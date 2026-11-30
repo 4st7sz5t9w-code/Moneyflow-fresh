@@ -342,3 +342,8 @@ input,select,textarea,.xField input,.xField select{background:#0c1728!important;
 #shifts #xHistory .mfEditShiftBtn{display:inline-flex!important;visibility:visible!important;opacity:1!important;align-items:center!important;justify-content:center!important;gap:7px!important;min-height:36px!important;padding:8px 12px!important;margin-top:9px!important;border-radius:10px!important;background:#214d78!important;border:1px solid #4c91cf!important;color:#f4f9ff!important;font-size:11px!important;font-weight:800!important;line-height:1!important;position:relative!important;z-index:3!important;cursor:pointer!important;box-shadow:0 3px 12px #0003!important}
 #shifts #xHistory .mfEditShiftBtn:active{background:#2b659b!important;transform:translateY(1px)!important}
 #shifts #xHistory .xDayShift>div:last-child{min-width:108px!important;display:flex!important;flex-direction:column!important;align-items:flex-start!important}
+
+/* Live shift elapsed time and earned-pay readout */
+#shifts .xOpen .xLive{font-size:30px!important;font-weight:850!important;letter-spacing:-.7px!important;color:#f1f7ff!important;margin:9px 0 5px!important;line-height:1.2!important}
+#shifts .xOpen .xLivePay{display:inline-flex!important;align-items:center!important;margin:3px 0 9px!important;padding:7px 11px!important;border-radius:9px!important;background:#123c42!important;border:1px solid #236b69!important;color:#78e4d5!important;font-size:13px!important;font-weight:800!important}
+#shifts .xOpen .xHint{display:block!important;color:#9bb0c9!important;font-size:11px!important}
