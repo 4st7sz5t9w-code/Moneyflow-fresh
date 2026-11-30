@@ -282,3 +282,34 @@ button:focus-visible,.btn:focus-visible,input:focus-visible,select:focus-visible
 @media(prefers-reduced-motion:reduce){
   *,*:before,*:after{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}
 }
+
+
+/* Shift workflow: compact, touch-friendly and responsive */
+#shifts .mfShiftMainGrid{grid-template-columns:minmax(0,.9fr) minmax(0,1.35fr)!important;gap:16px!important}
+#shifts .mfShiftSetup,#shifts .mfShiftHistory,#shifts .mfShiftInsights{border-radius:18px!important;padding:18px!important}
+#shifts .xDayShift{align-items:center!important;flex-wrap:wrap!important}
+#shifts .xDayShift [data-edit-shift]{min-height:34px!important;font-size:11px!important}
+#shifts .xDayShift small{line-height:1.55!important}
+#xEditShiftModal>div{width:min(540px,100%)!important;max-height:88dvh!important;overflow:auto!important}
+#xEditShiftForm{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:10px!important}
+#xEditShiftForm .xActions{position:sticky;bottom:-20px;background:#fffefa;padding:12px 0 4px;z-index:2}
+#xEditShiftForm .xActions button{flex:1;min-height:46px!important}
+@media(max-width:760px){
+ #shifts .mfShiftMainGrid{grid-template-columns:minmax(0,1fr)!important;grid-template-areas:"setup" "history" "insight"!important;gap:12px!important}
+ #shifts .mfShiftSetup,#shifts .mfShiftHistory,#shifts .mfShiftInsights{grid-column:1!important;grid-row:auto!important;padding:16px!important}
+ #shifts .xGrid{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:8px!important}
+ #shifts .xStat{padding:13px!important}
+ #shifts .xStat b{font-size:19px!important}
+ #shifts .xForm{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:9px!important}
+ #shifts .xField input,#shifts .xField select{min-height:46px!important}
+ #shifts .xActions button{min-height:45px!important}
+ #shifts .xDayShift{gap:8px!important}
+ #shifts .xDayShift>div:first-child{min-width:0;flex:1 1 65%}
+ #shifts .xDayShift>div:last-child{flex:0 0 auto}
+ #xEditShiftModal{padding:10px!important;align-items:flex-end!important}
+ #xEditShiftModal>div{max-height:86dvh!important;padding:18px!important;border-radius:22px 22px 14px 14px!important}
+}
+@media(max-width:360px){
+ #shifts .xForm,#xEditShiftForm{grid-template-columns:minmax(0,1fr)!important}
+ #shifts .xField.full,#xEditShiftForm .xField.full{grid-column:1!important}
+}
